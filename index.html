@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Info Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #b7c7ef;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      background: linear-gradient(to right, #032540, #6EC6FF);
+      color: white;
+      padding: 20px 10px;
+    }
+
+    .profile {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .profile img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #ddd;
+    }
+
+    .upload-btn {
+      margin-top: 10px;
+    }
+
+    /* Layout container */
+    .main-content {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding: 20px;
+    }
+
+    .info-box, .description {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 20px;
+      width: 90%;
+      max-width: 400px;
+    }
+
+    .info-box {
+      background: linear-gradient(to right, #5b1325, #6EC6FF);
+      color: white;
+    }
+
+    .info-box h3, .description h3 {
+      margin-top: 0;
+    }
+
+    /* Second section */
+    .extra-section {
+      background-color: #aab4bc;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .extra-section h3 {
+      color: #2196F3;
+      margin-top: 0;
+    }
+
+    .extra-section ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .extra-section ul li {
+      margin: 5px 0;
+    }
+
+    .social-links a {
+      text-decoration: none;
+      color: #2196F3;
+      font-weight: bold;
+    }
+
+    .buttons {
+      text-align: center;
+      margin: 15px 0;
+    }
+
+    .btn {
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      margin: 5px;
+      border-radius: 8px;
+      cursor: pointer;
+      color: white;
+      background-color: #2cdd34;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      opacity: 0.85;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: #2196F3;
+      color: white;
+      padding: 10px;
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 800px) {
+      .main-content {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Personal Info Page</h1>
+  </header>
+
+  <div class="profile">
+    <!-- 👇 Replace "System" -->
+    <img id="profilePic" src="myphoto.jpg" alt="Profile Photo">
+    <div class="upload-btn">
+      <input type="file" id="upload" accept="image/*">
+    </div>
+  </div>
+
+  <div class="main-content">
+    <!-- Personal Info -->
+    <div class="info-box">
+      <h3>My Personal Info</h3>
+      <p><strong>Name:</strong> Erl John Dela Cruz</p>
+      <p><strong>Age:</strong> 23</p>
+      <p><strong>Place:</strong> Bantayan Kab. city</p>
+      <p><strong>Relationship Status:</strong> sana all</p>
+    </div>
+
+    <!-- Description -->
+    <div class="description">
+      <h3>About Me</h3>
+      <p>I’m Erl John J. Dela Cruz, a 23-year-old from Brgy. Bantayan. I consider myself a hardworking, responsible, and goal-oriented person who always strives to do my best in everything I do. I enjoy learning new skills, exploring creative ideas, and challenging myself to grow both personally and professionally.</p>
+      <p>I believe in the importance of respect, honesty, and teamwork — values that guide me in my daily life and interactions with others. I’m also someone who stays calm under pressure and approaches problems with a positive and practical mindset.</p>
+      <p>During my free time, I like discovering new things that inspire me, whether it’s through technology, design, or simply observing the world around me. My goal is to build a life filled with learning, success, and balance — to achieve my dreams while helping others along the way.</p>
+    </div>
+  </div>
+
+  <!-- Extra Section -->
+  <div class="extra-section">
+    <h3>My Hobbies</h3>
+    <ul>
+      <li>🎮 Playing online games</li>
+      <li>🎵 Listening to music</li>
+      <li>📱 Exploring new tech and apps</li>
+      <li>📸 Taking photos of nature</li>
+    </ul>
+
+    <h3>My Goals</h3>
+    <ul>
+      <li>🎓 Continue learning and improving my skills</li>
+      <li>💼 Build a stable career in technology</li>
+      <li>🌍 Help my family and community</li>
+      <li>💡 Inspire others to stay motivated</li>
+    </ul>
+
+    <h3>Social Media Links</h3>
+    <div class="social-links">
+      <p>📘 <a href="https://facebook.com" target="_blank">Facebook</a></p>
+      <button class="upload-btn" onclick="window.open('https://www.facebook.com/share/17FvWgg2si/', 'blank')">
+        Open my Facebook
+      </button>
+      <p>📸 <a href="https://instagram.com" target="_blank">Instagram</a></p>
+      <button class="upload-btn" onclick="window.open('https://www.instagram.com/saitamaloy_tzy?igsh=b3c5OWp1bzZrbHg0', 'blank')">
+        Open my Instagram
+      </button>
+      <p>🎵 <a href="https://tiktok.com" target="_blank">Tiktok</a></p>
+      <button class="upload-btn" onclick="window.open('https://www.tiktok.com/@saitamaloytzy?_r=1&_t=ZS-91KYSIodQ49', 'blank')">
+        Open my Tiktok
+      </button>
+    </div>
+
+    <div class="buttons">
+      <button class="btn" onclick="contactMe()">Contact Me</button>
+    </div>
+  </div>
+
+  <footer>@ 2025 Erl John Dela Cruz. All rights reserved</footer>
+
+  <script>
+    const profilePic = document.getElementById('profilePic');
+    const upload = document.getElementById('upload');
+
+    // Load saved image if exists, else use your own local photo
+    window.onload = function() {
+      const savedImage = localStorage.getItem('profileImage');
+      if (savedImage) {
+        profilePic.src = savedImage;
+      } else {
+        profilePic.src = "myphoto.jpg"; // 👈 your own image file
+      }
+    };
+
+    // Upload and save image
+    upload.addEventListener('change', function() {
+      const file = this.files[0];
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = function(e) {
+          profilePic.src = e.target.result;
+          localStorage.setItem('profileImage', e.target.result);
+        };
+        reader.readAsDataURL(file);
+      }
+    });
+
+    // Contact button action
+    function contactMe() {
+      alert('📧 You can contact me at: erljohn@example.com');
+    }
+  </script>
+
+</body>
+</html>
+
